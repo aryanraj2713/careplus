@@ -88,7 +88,10 @@ export default function Page() {
           <Help />
         </div>
       </header>
-      <main className="mx-auto max-w-[1160px] px-5 pt-8 pb-14 sm:px-9 sm:pt-11">
+      <main
+        id="checker"
+        className="mx-auto max-w-[1160px] px-5 pt-8 pb-14 sm:px-9 sm:pt-11"
+      >
         <div className="mb-3 flex items-center gap-3 text-[13px] font-semibold">
           <span className="rounded-full bg-[#e0f2e8] px-3 py-1 text-brand">
             Dependent care FSA
@@ -101,7 +104,13 @@ export default function Page() {
           Daycare receipt check
         </h1>
         <p className="mt-2 mb-7 text-[16px] text-muted sm:text-[17px]">
-          Catch missing details before you submit your claim.
+          Catch missing details before you submit your claim.{" "}
+          <a
+            href="#guide"
+            className="link text-brand underline underline-offset-4 lg:hidden"
+          >
+            Receipt guide and examples
+          </a>
         </p>
         <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,2.16fr)_minmax(315px,1fr)] lg:gap-7">
           <div

@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { ArrowLeft, Copy, CalendarPlus } from "lucide-react";
 import type { Result } from "../lib/check";
-import { guidance } from "./help";
 
 function Reminder() {
   const [date, setDate] = useState("");
@@ -141,13 +140,8 @@ export default function Results({
         itemized receipt in your benefits portal before the filing deadline and
         keep your confirmation. Your administrator decides approval.
       </p>
-      <a
-        className="link text-brand underline"
-        href={guidance}
-        target="_blank"
-        rel="noreferrer"
-      >
-        See Optum’s documentation examples
+      <a className="link text-brand underline" href="#guide">
+        Check weekly and third-party requirements and see examples
       </a>
       <Reminder />
     </div>

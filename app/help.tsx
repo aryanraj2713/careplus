@@ -1,3 +1,4 @@
+import { SampleReceipt } from "./receipt-guide";
 import Image from "next/image";
 import { CircleHelp, FileText, ShieldCheck, ArrowUpRight } from "lucide-react";
 import { Modal } from "./ui";
@@ -32,8 +33,9 @@ export function Help() {
         </li>
       </ol>
       <p className="my-5 text-sm text-muted">
-        For multiple weeks, mixed fees, third-party receipts, or other types of
-        care, ask your plan about additional documentation.
+        For multiple weeks, Optum asks for a weekly breakdown. Third-party
+        receipts require a provider signature and SSN or TIN. Check those
+        separately with your plan.
       </p>
       <a
         className="link text-brand"
@@ -72,25 +74,16 @@ export function Sidebar() {
             </button>
           }
         >
-          <div className="rounded-xl border border-dashed border-[#b7a8d8] bg-[#faf8ff] p-5">
-            <h3 className="mb-4 text-lg">Maple Daycare Center</h3>
-            {Object.entries({
-              Child: "Sam Lee",
-              Service: "Daycare tuition",
-              "Dates of care": "Nov 2–6, 2026",
-              "Amount charged": "$320.00",
-              "Payment date": "Nov 9, 2026",
-            }).map(([name, value]) => (
-              <div
-                className="flex flex-wrap justify-between gap-1 border-t border-line py-3 text-sm"
-                key={name}
-              >
-                <span>{name}</span>
-                <strong>{value}</strong>
-              </div>
-            ))}
-          </div>
+          <SampleReceipt />
         </Modal>
+        <div className="mt-4">
+          <a
+            href="#samples"
+            className="link text-[#514080] underline underline-offset-4"
+          >
+            Compare all 5 sample receipts
+          </a>
+        </div>
       </section>
       <div className="flex gap-3 px-3">
         <ShieldCheck className="mt-0.5 text-brand" size={21} />
