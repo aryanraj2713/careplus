@@ -66,7 +66,7 @@ const incomplete: Example[] = [
       ["Service", "Daycare tuition"],
       ["Amount charged", "$280.00"],
     ],
-    note: "Request a signed receipt from Oak showing the child’s name, dates of care and provider tax ID. Alex’s name alone only identifies the account holder.",
+    note: "Ask Oak for a receipt showing the child’s name and dates of care. Alex is the account holder. Check whether your plan also requires a signature and provider tax ID.",
   },
 ];
 export function SampleReceipt({ example = weekly }: { example?: Example }) {
@@ -146,8 +146,8 @@ export function ReceiptGuide() {
       </h2>
       <p className="mt-3 max-w-3xl leading-7 text-muted">
         Before filing a dependent care FSA (DCFSA) claim, check the receipt for
-        these five details. Optum also asks for extra documentation in the cases
-        below. Your plan administrator makes the approval decision.
+        these five details. Your plan administrator may ask for additional
+        documentation before approving your claim.
       </p>
       <ol className="my-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
         {fields.map(([name, hint], i) => (
@@ -166,17 +166,17 @@ export function ReceiptGuide() {
         <div>
           <h3 className="text-lg">Does the receipt cover several weeks?</h3>
           <p className="mt-1 text-[15px] leading-6 text-muted">
-            Optum asks for a breakdown for every week. Check each week’s dates
-            and charges individually, even if you paid in one installment.
+            Ask your provider to list each week’s service dates and charges
+            separately, even if you paid for all the weeks at once.
           </p>
         </div>
         <div>
           <h3 className="text-lg">Is it a third-party receipt?</h3>
           <p className="mt-1 text-[15px] leading-6 text-muted">
-            Optum requires the provider’s signature and either their Social
-            Security number (SSN) or tax identification number (TIN). Use your
-            plan’s secure submission process. Keep tax IDs out of Careplus and
-            email.
+            Your plan may require the provider’s signature and either their
+            Social Security number (SSN) or tax identification number (TIN). Use
+            your plan’s secure submission process. Keep tax IDs out of Careplus
+            and email.
           </p>
         </div>
       </div>

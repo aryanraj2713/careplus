@@ -1,10 +1,7 @@
 import { SampleReceipt } from "./receipt-guide";
 import Image from "next/image";
-import { CircleHelp, FileText, ShieldCheck, ArrowUpRight } from "lucide-react";
+import { CircleHelp, FileText, ShieldCheck } from "lucide-react";
 import { Modal } from "./ui";
-
-export const guidance =
-  "https://www.optum.com/en/financial-services/learn/claims-resource-center/get-your-dcfsa-claim-approved.html";
 
 export function Help() {
   return (
@@ -32,19 +29,10 @@ export function Help() {
           Submit the provider’s receipt through your plan’s portal.
         </li>
       </ol>
-      <p className="my-5 text-sm text-muted">
-        For multiple weeks, Optum asks for a weekly breakdown. Third-party
-        receipts require a provider signature and SSN or TIN. Check those
-        separately with your plan.
+      <p className="mt-5 text-sm text-muted">
+        If your receipt covers several weeks or comes from a third party, check
+        with your plan about any extra documentation before filing.
       </p>
-      <a
-        className="link text-brand"
-        href={guidance}
-        target="_blank"
-        rel="noreferrer"
-      >
-        Optum receipt guidelines <ArrowUpRight size={16} />
-      </a>
     </Modal>
   );
 }
