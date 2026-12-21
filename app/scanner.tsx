@@ -89,6 +89,7 @@ export function Scanner({
         ) : (
           <button
             className="action primary"
+            aria-describedby="scan-notice"
             onClick={() => picker.current?.click()}
           >
             <ScanLine size={18} />
@@ -96,6 +97,10 @@ export function Scanner({
           </button>
         )}
       </div>
+      <p className="mt-3 text-sm text-muted" id="scan-notice">
+        This scanner uses AI-based OCR and can make mistakes. Check all
+        suggested details against your receipt.
+      </p>
       {error && (
         <p className="mt-2 text-sm text-red-800" role="alert">
           {error}

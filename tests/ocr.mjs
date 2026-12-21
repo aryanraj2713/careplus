@@ -105,13 +105,11 @@ try {
         },
         { fixture, degraded },
       );
-      await p
-        .locator('input[type="file"]')
-        .setInputFiles({
-          name: "test.jpg",
-          mimeType: "image/jpeg",
-          buffer: Buffer.from(data, "base64"),
-        });
+      await p.locator('input[type="file"]').setInputFiles({
+        name: "test.jpg",
+        mimeType: "image/jpeg",
+        buffer: Buffer.from(data, "base64"),
+      });
       await p
         .locator("pre,p[role=alert]")
         .first()
@@ -143,6 +141,7 @@ try {
         console.log(await p.locator("[role=alert]").allTextContents());
       else {
         if (!degraded && fixture === fixtures[0]) {
+          await p.getByText("AI-based OCR can misread").waitFor();
           await p.getByRole("button", { name: "Review results" }).click();
           await p
             .getByText("Confirm that you compared", { exact: false })

@@ -130,7 +130,7 @@ export default function Page() {
                     </p>
                     <p className="my-1 text-sm text-muted">
                       {receipt.matches.some(Boolean)
-                        ? "Check each highlighted line against your receipt. Fill in any unanswered details."
+                        ? "AI-based OCR can misread names, dates and charges. Check every suggestion against your receipt and fill in any blanks."
                         : "No details recognized. Start over with a sharper, closer photo or complete the checklist manually."}
                     </p>
                     <details>

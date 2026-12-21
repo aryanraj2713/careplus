@@ -196,9 +196,10 @@ export function ReceiptGuide() {
       <h3 className="mt-8 text-lg">How does the receipt scanner work?</h3>
       <p className="mt-2 max-w-3xl leading-7 text-muted">
         Choose a clear, upright photo of a printed English receipt for one child
-        and one week of care. Optical character recognition (OCR) runs in your
-        browser. Check each suggestion against the original. The scanner doesn’t
-        verify weekly breakdowns, tax IDs or signatures.
+        and one week of care. The scanner uses AI-based optical character
+        recognition (OCR) in your browser. It can make mistakes, so check each
+        suggestion against the original. The scanner doesn’t verify weekly
+        breakdowns, tax IDs or signatures.
       </p>
       <div className="mt-6 flex flex-wrap justify-between gap-4 border-t border-line pt-5">
         <a
