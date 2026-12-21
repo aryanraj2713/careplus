@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans Variable", sans-serif;
+  --font-display: "Manrope Variable", sans-serif;
+  --color-ink: #172f2b;
+  --color-muted: #586862;
+  --color-brand: #11644e;
+  --color-line: #e1e6e2;
+}
+@layer base {
+  body {
+    @apply bg-[#f8f9f6] text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-extrabold tracking-[-.035em];
+  }
+  button,
+  a {
+    @apply cursor-pointer transition-colors;
+  }
+  button:disabled {
+    @apply cursor-default;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-3 outline-brand;
+  }
+  svg {
+    @apply shrink-0;
+  }
+}
+@layer components {
+  .card {
+    @apply rounded-[22px] border border-line bg-white shadow-[0_3px_10px_#243b2d06];
+  }
+  .action {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-[15px] font-bold;
+  }
+  .primary {
+    @apply bg-brand text-white hover:bg-[#094937];
+  }
+  .secondary {
+    @apply border border-line bg-white hover:bg-[#f2f6f3];
+  }
+  .link {
+    @apply inline-flex items-center gap-2 text-sm font-semibold hover:text-brand hover:underline;
+  }
+}
